@@ -16,7 +16,7 @@ A cute interactive Valentine’s Day webpage that asks a very important question
 ## ✏️ Change the Name
 Open `index.html` and edit this line:
 
-<h2>Nirali, will you be my Valentine? 💘</h2>
+<h2>KAZIWA, will you be my Valentine? 💘</h2>
 
 Replace **Nirali** with any name you want.
 
